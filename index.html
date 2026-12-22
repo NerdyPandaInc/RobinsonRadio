@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d18">
+  <title>My Music - Your Personal Music World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="logo">♫ Robinson<span>Radio</span></div>
+
+    <p class="menu-label">MENU</p>
+    <button class="nav active" data-page="home">⌂ Home</button>
+    <button class="nav" data-page="library">♫ Music Library</button>
+    <button class="nav" data-page="favorites">♥ Favorites</button>
+
+    <p class="menu-label">MY PLAYLISTS</p>
+    <div id="playlistMenu"></div>
+    <button class="new-playlist" id="createPlaylist">＋ Create Playlist</button>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <div class="brand-mobile">♫ MY MUSIC</div>
+      <input id="search" type="search"
+        placeholder="Search songs, artists...">
+    </header>
+
+    <section class="welcome">
+      <p class="eyebrow">The Robinson's SOUNDTRACK</p>
+      <h1 id="pageTitle">Discover Music</h1>
+      <p>Listen to your favorite music, anytime.</p>
+    </section>
+
+    <section class="actions">
+      <label class="upload-button" for="upload">
+        ＋ Upload Music
+      </label>
+      <input id="upload" type="file" accept="audio/*" multiple>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <h2 id="sectionTitle">Your Music</h2>
+        <span id="songCount"></span>
+      </div>
+      <div id="songGrid" class="song-grid"></div>
+    </section>
+
+  </main>
+</div>
+
+<!-- BOTTOM MUSIC PLAYER -->
+
+<footer class="player">
+
+  <div class="now-playing">
+    <img id="playerCover"
+      src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=300"
+      alt="Album cover">
+
+    <div class="track-info">
+      <h3 id="playerTitle">Choose a song</h3>
+      <p id="playerArtist">Your Music Library</p>
+    </div>
+
+    <button id="likeCurrent" class="like-button">♡</button>
+  </div>
+
+  <div class="player-center">
+
+    <div class="controls">
+      <button id="shuffleButton" title="Shuffle">⤨</button>
+      <button id="previousButton" title="Previous">⏮</button>
+      <button id="playButton" class="play-button" title="Play">▶</button>
+      <button id="nextButton" title="Next">⏭</button>
+      <button id="repeatButton" title="Repeat">↻</button>
+    </div>
+
+    <div class="progress-container">
+      <span id="currentTime">0:00</span>
+      <input id="progress" type="range" min="0" max="100" value="0">
+      <span id="duration">0:00</span>
+    </div>
+
+  </div>
+
+  <div class="volume-container">
+    <span>🔊</span>
+    <input id="volume" type="range" min="0" max="1"
+      step="0.01" value="0.8">
+  </div>
+
+</footer>
+
+<audio id="audio" preload="metadata"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
