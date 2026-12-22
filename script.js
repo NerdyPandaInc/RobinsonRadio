@@ -8,7 +8,7 @@ const tracks = [
   ['Candlelit Christmas Eve', 'Candlelit Christmas Eve.mp3'],
   ['Christmas Is A Feeling', 'Christmas Is A Feeling.mp3'],
   ['Christmas Is Calling Me Home', 'Christmas Is Calling Me Home (2).mp3'],
-  ['Christmas with the Robinsons', 'Christmas with the Robinsons.wav'],
+  ['Christmas with the Robinsons', 'Christmas with the Robinsons.mp3'],
   ["Don't Open It Yet", "Don't Open It Yet.mp3"],
   ['He Called You Dad', 'He Called You Dad (1).mp3'],
   ['Mrs. and Mr. Robinson', 'Mrs. and Mr. Robinson.mp3'],
