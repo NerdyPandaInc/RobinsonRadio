@@ -8,12 +8,13 @@ const tracks = [
   ['Candlelit Christmas Eve', 'Candlelit Christmas Eve.mp3'],
   ['Christmas Is A Feeling', 'Christmas Is A Feeling.mp3'],
   ['Christmas Is Calling Me Home', 'Christmas Is Calling Me Home (2).mp3'],
-  ['Christmas with the Robinsons', 'Christmas with the Robinsons.mp3'],
+  ['Christmas with the Robinsons', 'Christmas with the Robinsons.wav'],
   ["Don't Open It Yet", "Don't Open It Yet.mp3"],
   ['He Called You Dad', 'He Called You Dad (1).mp3'],
   ['Mrs. and Mr. Robinson', 'Mrs. and Mr. Robinson.mp3'],
   ['Sleep in Heavenly Peace', 'Sleep in Heavenly Peace.mp3'],
-  ['This Christmas Night', 'This Christmas Night.mp3']
+  ['This Christmas Night', 'This Christmas Night.mp3'],
+  ['Merry Christmas, Grandma','Merry Christmas, Grandma.mp3']
 ];
 const songs = tracks.map(([title, filename], index) => ({
   id: index + 1, title, artist: 'Christmas Collection',
