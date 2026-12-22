@@ -1,6 +1,6 @@
 const audio = document.getElementById('audio');
 const grid = document.getElementById('songGrid');
-const cover = '/music/christmas_with_the_robinsons_3000x3000.png';
+const cover = '/music/Christmas With the Robinsons by Firelight.png';
 
 // Filenames must match the uploaded files exactly, including spaces and (1)/(2).
 const tracks = [
